@@ -1,19 +1,19 @@
 # Designers Famosos
 
-> Rankings de designers por categoria e país. A ordem segue o número de idiomas com artigo na Wikipédia: mede fama, não qualidade. 17967 nomes. Um projeto da BiblioVerse.
+> Rankings de designers por categoria e país. A ordem segue o número de idiomas com artigo na Wikipédia: mede fama, não qualidade. 18026 nomes. Um projeto da BiblioVerse.
 
 - [Ranking geral](https://famousdesigners.biblioverse.org/br/designers.html): 3753 nomes. Primeiros: Jony Ive, El Lissitzky, Alexander Rodchenko, Saul Bass, Giorgetto Giugiaro.
 - [Mulheres no design](https://famousdesigners.biblioverse.org/br/listas/mulheres.html): 375 nomes. Primeiros: Susan Kare, Eiko Ishioka, Margaret Calvert, Paula Scher, Carol Twombly.
-- [Design gráfico](https://famousdesigners.biblioverse.org/br/categorias/design-grafico.html): 5391 nomes. Primeiros: Jony Ive, El Lissitzky, Alexander Rodchenko, Saul Bass, Storm Thorgerson.
-- [Logo e IV](https://famousdesigners.biblioverse.org/br/categorias/logo-e-iv.html): 1673 nomes. Primeiros: Alexander Rodchenko, Saul Bass, Raymond Loewy, Adrian Frutiger, Paul Rand.
-- [Designers de tipografia](https://famousdesigners.biblioverse.org/br/categorias/tipografia.html): 1995 nomes. Primeiros: El Lissitzky, Adrian Frutiger, Susan Kare, Claude Garamond, Milton Glaser.
-- [Designers de revistas e livros](https://famousdesigners.biblioverse.org/br/categorias/revistas-e-livros.html): 1381 nomes. Primeiros: El Lissitzky, Alexander Rodchenko, Saul Bass, John Heartfield, Paul Rand.
-- [Infografistas](https://famousdesigners.biblioverse.org/br/categorias/infografistas.html): 678 nomes. Primeiros: Otl Aicher, Erik Spiekermann, Margaret Calvert, Massimo Vignelli, Harry Beck.
-- [UX/UI designers](https://famousdesigners.biblioverse.org/br/categorias/ux-ui.html): 1392 nomes. Primeiros: Jony Ive, Jef Raskin, Susan Kare, Bill Moggridge, Alan Cooper.
-- [Motion design](https://famousdesigners.biblioverse.org/br/categorias/motion-design.html): 898 nomes. Primeiros: Saul Bass, Maurice Binder, Martin Lambie-Nairn, Hans Donner, Wayne Fitzgerald.
-- [Design industrial e de produto](https://famousdesigners.biblioverse.org/br/categorias/design-industrial-e-de-produto.html): 1769 nomes. Primeiros: Jony Ive, Alexander Rodchenko, Giorgetto Giugiaro, Raymond Loewy, Philippe Starck.
+- [Design gráfico](https://famousdesigners.biblioverse.org/br/categorias/design-grafico.html): 5444 nomes. Primeiros: Jony Ive, El Lissitzky, Alexander Rodchenko, Saul Bass, Storm Thorgerson.
+- [Logo e IV](https://famousdesigners.biblioverse.org/br/categorias/logo-e-iv.html): 1693 nomes. Primeiros: Alexander Rodchenko, Saul Bass, Raymond Loewy, Adrian Frutiger, Paul Rand.
+- [Designers de tipografia](https://famousdesigners.biblioverse.org/br/categorias/tipografia.html): 2002 nomes. Primeiros: El Lissitzky, Adrian Frutiger, Susan Kare, Claude Garamond, Milton Glaser.
+- [Designers de revistas e livros](https://famousdesigners.biblioverse.org/br/categorias/revistas-e-livros.html): 1416 nomes. Primeiros: El Lissitzky, Alexander Rodchenko, Saul Bass, John Heartfield, Paul Rand.
+- [Infografistas](https://famousdesigners.biblioverse.org/br/categorias/infografistas.html): 679 nomes. Primeiros: Otl Aicher, Erik Spiekermann, Margaret Calvert, Massimo Vignelli, Harry Beck.
+- [UX/UI designers](https://famousdesigners.biblioverse.org/br/categorias/ux-ui.html): 1396 nomes. Primeiros: Jony Ive, Jef Raskin, Susan Kare, Bill Moggridge, Alan Cooper.
+- [Motion design](https://famousdesigners.biblioverse.org/br/categorias/motion-design.html): 903 nomes. Primeiros: Saul Bass, Maurice Binder, Martin Lambie-Nairn, Hans Donner, Wayne Fitzgerald.
+- [Design industrial e de produto](https://famousdesigners.biblioverse.org/br/categorias/design-industrial-e-de-produto.html): 1770 nomes. Primeiros: Jony Ive, Alexander Rodchenko, Giorgetto Giugiaro, Raymond Loewy, Philippe Starck.
 - [Estados Unidos](https://famousdesigners.biblioverse.org/br/paises/estados-unidos.html): 1362 nomes. Primeiros: Saul Bass, Jef Raskin, Paul Rand, Susan Kare, Milton Glaser.
-- [Brasil](https://famousdesigners.biblioverse.org/br/paises/brasil.html): 1125 nomes. Primeiros: Fernanda Viégas, Bea Feitler, Hans Donner, Everaldo Coelho, Sergio Rodrigues.
+- [Brasil](https://famousdesigners.biblioverse.org/br/paises/brasil.html): 1184 nomes. Primeiros: Fernanda Viégas, Bea Feitler, Hans Donner, Everaldo Coelho, Sergio Rodrigues.
 - [Alemanha](https://famousdesigners.biblioverse.org/br/paises/alemanha.html): 784 nomes. Primeiros: Dieter Rams, John Heartfield, Jan Tschichold, Otl Aicher, Hermann Zapf.
 - [Rússia](https://famousdesigners.biblioverse.org/br/paises/russia.html): 697 nomes. Primeiros: El Lissitzky, Alexander Rodchenko, Gustavs Klucis, Heorhii Narbut, Maral Rahmanzade.
 - [Reino Unido](https://famousdesigners.biblioverse.org/br/paises/reino-unido.html): 587 nomes. Primeiros: Jony Ive, Storm Thorgerson, David Armstrong-Jones, 2nd Earl of Snowdon, John Baskerville, Eric Gill.
