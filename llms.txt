@@ -1,0 +1,137 @@
+# Famous Designers
+
+> Rankings of designers by category and country. The order follows the number of Wikipedia languages with an article: it measures fame, not quality. 17966 names. A BiblioVerse project.
+
+- [Overall](https://famousdesigners.biblioverse.org/designers.html): 3753 names. Top: Jony Ive, El Lissitzky, Alexander Rodchenko, Saul Bass, Giorgetto Giugiaro.
+- [Women in design](https://famousdesigners.biblioverse.org/lists/women.html): 375 names. Top: Susan Kare, Eiko Ishioka, Margaret Calvert, Paula Scher, Carol Twombly.
+- [Graphic design](https://famousdesigners.biblioverse.org/categories/graphic-design.html): 5390 names. Top: Jony Ive, El Lissitzky, Alexander Rodchenko, Saul Bass, Storm Thorgerson.
+- [Logo and identity](https://famousdesigners.biblioverse.org/categories/logo-and-identity.html): 1671 names. Top: Alexander Rodchenko, Saul Bass, Raymond Loewy, Adrian Frutiger, Paul Rand.
+- [Type designers](https://famousdesigners.biblioverse.org/categories/type-designers.html): 1995 names. Top: El Lissitzky, Adrian Frutiger, Susan Kare, Claude Garamond, Milton Glaser.
+- [Magazine and book designers](https://famousdesigners.biblioverse.org/categories/magazine-and-book-design.html): 1381 names. Top: El Lissitzky, Alexander Rodchenko, Saul Bass, John Heartfield, Paul Rand.
+- [Information designers](https://famousdesigners.biblioverse.org/categories/information-designers.html): 678 names. Top: Otl Aicher, Erik Spiekermann, Margaret Calvert, Massimo Vignelli, Harry Beck.
+- [UX/UI designers](https://famousdesigners.biblioverse.org/categories/ux-ui-designers.html): 1392 names. Top: Jony Ive, Jef Raskin, Susan Kare, Bill Moggridge, Alan Cooper.
+- [Motion design](https://famousdesigners.biblioverse.org/categories/motion-design.html): 898 names. Top: Saul Bass, Maurice Binder, Martin Lambie-Nairn, Hans Donner, Wayne Fitzgerald.
+- [Industrial and product design](https://famousdesigners.biblioverse.org/categories/industrial-and-product-design.html): 1769 names. Top: Jony Ive, Alexander Rodchenko, Giorgetto Giugiaro, Raymond Loewy, Philippe Starck.
+- [United States](https://famousdesigners.biblioverse.org/countries/united-states.html): 1362 names. Top: Saul Bass, Jef Raskin, Paul Rand, Susan Kare, Milton Glaser.
+- [Brazil](https://famousdesigners.biblioverse.org/countries/brazil.html): 1124 names. Top: Fernanda Viégas, Bea Feitler, Hans Donner, Everaldo Coelho, Sergio Rodrigues.
+- [Germany](https://famousdesigners.biblioverse.org/countries/germany.html): 784 names. Top: Dieter Rams, John Heartfield, Jan Tschichold, Otl Aicher, Hermann Zapf.
+- [Russia](https://famousdesigners.biblioverse.org/countries/russia.html): 697 names. Top: El Lissitzky, Alexander Rodchenko, Gustavs Klucis, Heorhii Narbut, Maral Rahmanzade.
+- [United Kingdom](https://famousdesigners.biblioverse.org/countries/united-kingdom.html): 587 names. Top: Jony Ive, Storm Thorgerson, David Armstrong-Jones, 2nd Earl of Snowdon, John Baskerville, Eric Gill.
+- [Poland](https://famousdesigners.biblioverse.org/countries/poland.html): 372 names. Top: Henryk Tomaszewski, Jan Lenica, Ewa Braun, Rafał Olbiński, Wojciech Fangor.
+- [Japan](https://famousdesigners.biblioverse.org/countries/japan.html): 368 names. Top: Eiko Ishioka, Shigeo Fukuda, Shigetaka Kurita, Kenya Hara, Atsuko Nishida.
+- [Italy](https://famousdesigners.biblioverse.org/countries/italy.html): 367 names. Top: Giorgetto Giugiaro, Ettore Sottsass, Giambattista Bodoni, Bruno Munari, Flaminio Bertoni.
+- [Spain](https://famousdesigners.biblioverse.org/countries/spain.html): 354 names. Top: Javier Mariscal, Ulpiano Checa, Alexandre de Riquer, Josep Renau, Carles Fontserè.
+- [Netherlands](https://famousdesigners.biblioverse.org/countries/netherlands.html): 344 names. Top: Dick Bruna, Willem Sandberg, Adrian van Hooydonk, Hella Jongerius, Joost Swarte.
+- [France](https://famousdesigners.biblioverse.org/countries/france.html): 306 names. Top: Raymond Loewy, Philippe Starck, Jules Chéret, Claude Garamond, Eugène Grasset.
+- [South Korea](https://famousdesigners.biblioverse.org/countries/south-korea.html): 295 names. Top: Min Hee-jin, Ahn Sang-soo, Yang Sung-chun, Kuho Jung, 권 지우.
+- [Canada](https://famousdesigners.biblioverse.org/countries/canada.html): 271 names. Top: Karim Rashid, Hugh Syme, Alma Duncan, Gustavo Chams, Indrani Pal-Chaudhuri.
+- [Ukraine](https://famousdesigners.biblioverse.org/countries/ukraine.html): 252 names. Top: Andriy Yermolenko, Mehemed Fehmy Agha, Diana Berg, Liuboslav Hutsaliuk, Zavoloka.
+- [Hungary](https://famousdesigners.biblioverse.org/countries/hungary.html): 199 names. Top: Sándor Bortnyik, György Kepes, Jules Engel, Tibor Kalman, Erwin Raisz.
+- [Australia](https://famousdesigners.biblioverse.org/countries/australia.html): 187 names. Top: Marc Newson, Harold Thomas, Nikita Ridgeway, Dan O'Connor, Alex Stitt.
+- [China](https://famousdesigners.biblioverse.org/countries/china.html): 181 names. Top: Kan Tai-keung, Wong Ping Pui, 王敏 (平面设计师), Albert Kai-Wing Ng, Kōichi Ōmura.
+- [Argentina](https://famousdesigners.biblioverse.org/countries/argentina.html): 180 names. Top: Ignacio Huang, Leo Obstbaum, América Sánchez, Alejandro Ros, Rodrigo Otazu.
+- [Switzerland](https://famousdesigners.biblioverse.org/countries/switzerland.html): 168 names. Top: Adrian Frutiger, Max Miedinger, Josef Müller-Brockmann, Rea Stark, Armin Hofmann.
+- [Vietnam](https://famousdesigners.biblioverse.org/countries/vietnam.html): 157 names. Top: Khoi Vinh, Alex Dang, Đan Thanh Linh, Andree Nguyen, Anray Lộc.
+- [India](https://famousdesigners.biblioverse.org/countries/india.html): 135 names. Top: R K Joshi, Sharmishta Roy, Prinz Nithik, Ranen Ayan Dutt, Sujata Keshavan.
+- [Indonesia](https://famousdesigners.biblioverse.org/countries/indonesia.html): 131 names. Top: Dwinita Larasati, Adien Gunarta, Abdul Djalil Pirous, Sabrina Rochelle Kalangie, Jessica Kumala Wongso.
+- [Portugal](https://famousdesigners.biblioverse.org/countries/portugal.html): 118 names. Top: Manuel Lima, José Pinto Coelho, Alda Rosa, Nuno Pinheiro, Bráulio Amado.
+- [Sweden](https://famousdesigners.biblioverse.org/countries/sweden.html): 114 names. Top: Sixten Sason, Carl Malmsten, Anna Maria Thelott, Franko Luin, Gillis Lundgren.
+- [Bangladesh](https://famousdesigners.biblioverse.org/countries/bangladesh.html): 113 names. Top: Abdul Gaffar, Abdullah Al Mamun, Abir Hossen, Abu Hanif Sajal, Abu Rahan.
+- [Mexico](https://famousdesigners.biblioverse.org/countries/mexico.html): 111 names. Top: Mónica Mayer, Arturo Vega, Vicente Rojo Almazán, Nunik Sauret, Angélica Carrasco.
+- [Turkey](https://famousdesigners.biblioverse.org/countries/turkey.html): 107 names. Top: Mengü Ertel, İhap Hulusi Görey, John Vassos, Rodin Alper Bingöl, Erdoğan Karayel.
+- [Denmark](https://famousdesigners.biblioverse.org/countries/denmark.html): 101 names. Top: Verner Panton, Hans Wegner, Poul Kjærholm, Nanna Ditzel, Astrid Andreasen.
+- [Austria](https://famousdesigners.biblioverse.org/countries/austria.html): 99 names. Top: Herbert Bayer, Robert Kalina, Alfred Roller, Ditha Moser, Vasyl Kasiyan.
+- [Finland](https://famousdesigners.biblioverse.org/countries/finland.html): 90 names. Top: Eero Aarnio, Ilmari Tapiovaara, Pirkko Vahtero, Henry Ericsson, Erik Bruun.
+- [Taiwan](https://famousdesigners.biblioverse.org/countries/taiwan.html): 90 names. Top: 王志弘, Lo, Yu-Fen, 余 松翰, 慢熟工作室 楊少鈞, 楊 順志.
+- [Belgium](https://famousdesigners.biblioverse.org/countries/belgium.html): 89 names. Top: Gisbert Combaz, Antoine de Vinck, Maarten van Severen, Man Arenas, Elisabeth Wesmael.
+- [Czech Republic](https://famousdesigners.biblioverse.org/countries/czech-republic.html): 86 names. Top: Václav Špála, František Štorm, Daniela Komatović, Helena Bochořáková-Dittrichová, Josef Týfa.
+- [Egypt](https://famousdesigners.biblioverse.org/countries/egypt.html): 81 names. Top: Deena Mohamed, Ganzeer, كاريل حمصي, Abdelrahim Amer, Abdelrahman Adel.
+- [Norway](https://famousdesigners.biblioverse.org/countries/norway.html): 80 names. Top: Peter Opsvik, Stian Hole, Tias Eckhoff, Johan Nordhagen, Øyvind Torseter.
+- [Romania](https://famousdesigners.biblioverse.org/countries/romania.html): 74 names. Top: Julius Podlipny, Bogdan Lascăr, Gyöngyvér Horváth, Marin Iorda, Daniel Dociu.
+- [Georgia](https://famousdesigners.biblioverse.org/countries/georgia.html): 72 names. Top: Zviad Tsikolia, Nodar Malazonia, Татьяна Гуляева, Alan Gе, Alex Gorbunov.
+- [Chile](https://famousdesigners.biblioverse.org/countries/chile.html): 69 names. Top: Matias Duarte, Alejandra Mustakis, Guisela Coto Mendoza Puentes, Hernando León, Santiago Nattino.
+- [Iran](https://famousdesigners.biblioverse.org/countries/iran.html): 69 names. Top: Vishka Asayesh, Reza Abedini, Ghobad Shiva, Arapik Baghdasarian, Mohammad Ehsai.
+- [Lithuania](https://famousdesigners.biblioverse.org/countries/lithuania.html): 69 names. Top: Gražina Didelytė, Moses Bahelfer, Rimantas Baldišius, Algis Kliševičius, Antanas Jankevičius.
+- [Colombia](https://famousdesigners.biblioverse.org/countries/colombia.html): 63 names. Top: Héctor Luis Bustamante, Angela Guzman, Sergio Trujillo Magnenat, Antonio Grass, Bernardo Rincón.
+- [Israel](https://famousdesigners.biblioverse.org/countries/israel.html): 59 names. Top: Ron Arad, Franzisca Baruch, Henri Friedlaender, Franz Kraus, Isaak Hayik.
+- [Serbia](https://famousdesigners.biblioverse.org/countries/serbia.html): 59 names. Top: Predrag Jakovljević, Radojica Živanović, Ferenc Baráth, Jovica Veljović, Rastko Ćirić.
+- [United Arab Emirates](https://famousdesigners.biblioverse.org/countries/united-arab-emirates.html): 58 names. Top: A. Hasan, Abd Shahad, Abdo Mohamed, Adi Ulitski, Agitparohod Skryabin.
+- [Saudi Arabia](https://famousdesigners.biblioverse.org/countries/saudi-arabia.html): 57 names. Top: Loai Naseem, Basmah Felemban, Abdelrahman Khaled, Abdulrahman Alfuhed, Adeeb Ramadan.
+- [Belarus](https://famousdesigners.biblioverse.org/countries/belarus.html): 50 names. Top: Валерый Антонавіч Рагалевіч, Уладзімір Іосіфавіч Жук, Aleh Hlekau, Maria Ihnatowicz, Вика Гучок.
+- [Bulgaria](https://famousdesigners.biblioverse.org/countries/bulgaria.html): 50 names. Top: Stefan Kanchev, Boris Angeluschew, Stefan Valev, Georgi Yanakiev, Vassil Yontchev.
+- [Pakistan](https://famousdesigners.biblioverse.org/countries/pakistan.html): 37 names. Top: Tony Arefin, Shehzil Malik, Adnan Didar, Aimen Arif, Aliyan karim.
+- [Kazakhstan](https://famousdesigners.biblioverse.org/countries/kazakhstan.html): 35 names. Top: Татьяна Терентьева, Ädilbek Kaisa, Aidar Musin, Alexander Pototsky, Alexandr Bairamov.
+- [New Zealand](https://famousdesigners.biblioverse.org/countries/new-zealand.html): 35 names. Top: Eileen Mayo, Joseph Churchward, Joseph Claude Sinel, Sarah Laing, Clifton Firth.
+- [Hong Kong](https://famousdesigners.biblioverse.org/countries/hong-kong.html): 34 names. Top: Or Chi-kin, Adolfo Arranz, Alice Mourou, Anthony Lam, Aria Yu.
+- [Greece](https://famousdesigners.biblioverse.org/countries/greece.html): 32 names. Top: Athanasios Babalis, Charis Tsevis, Adamantia Chatzivasileiou, Alex Pyrenis, Alexandros Nikou.
+- [Philippines](https://famousdesigners.biblioverse.org/countries/philippines.html): 27 names. Top: Kenneth Cobonpue, Adonis Durado, Carlo Vergara, CJ de Silva, Reese Lansangan.
+- [Malaysia](https://famousdesigners.biblioverse.org/countries/malaysia.html): 26 names. Top: Fahmi Reza, Tapa, BoonHwee Tay, Cheong Zhi Ling, CK Chin.
+- [Thailand](https://famousdesigners.biblioverse.org/countries/thailand.html): 26 names. Top: Anuthin Wongsunkakon, Jennarong Muengtaweepongsa, Arjin Tai, Bavorn Joradol, Daria Arefyeva.
+- [Cuba](https://famousdesigners.biblioverse.org/countries/cuba.html): 24 names. Top: José Fúster, Luis Vega de Castro, José Manuel Villa Castillo, Nelson Ponce, Vicente Wolf.
+- [Singapore](https://famousdesigners.biblioverse.org/countries/singapore.html): 24 names. Top: Amy Cheng, Alla Lopatkova, Andy Reynolds, Bao Lam, Chao Quan Choo.
+- [Armenia](https://famousdesigners.biblioverse.org/countries/armenia.html): 22 names. Top: Gayane Gyulamiryan, Khachik Samvelyan, Aleksandr Shingarev, Anna Matevosian, Anton Skvortsov.
+- [Peru](https://famousdesigners.biblioverse.org/countries/peru.html): 22 names. Top: Monky, Verónica Rueckner, Anderson Carranza Chilcano, Andrés Nakamatsu, Cástor Vera.
+- [South Africa](https://famousdesigners.biblioverse.org/countries/south-africa.html): 22 names. Top: ByLwansta, Theo Crosby, Brian Carter, Carien Moolman, Casper Schutte.
+- [Ireland](https://famousdesigners.biblioverse.org/countries/ireland.html): 21 names. Top: Steve Averill, Jarlath Hayes, Elizabeth Shaw, Alan Aboud, Alan Early.
+- [Azerbaijan](https://famousdesigners.biblioverse.org/countries/azerbaijan.html): 20 names. Top: Rasul Hasan, Chinara Shukurova, Farzaly Projects, Fidan Memmedli, Gunay Hasanova.
+- [Cyprus](https://famousdesigners.biblioverse.org/countries/cyprus.html): 20 names. Top: Alex Star, Alexander Aubakirov, Alina Mozer, Anastasia Chaosego, Anastasiia Rub.
+- [Slovenia](https://famousdesigners.biblioverse.org/countries/slovenia.html): 20 names. Top: Miljenko Licul, Oskar Kogoj, Karel Zelenko, Nika Zupanc, Robert Lešnik.
+- [Venezuela](https://famousdesigners.biblioverse.org/countries/venezuela.html): 19 names. Top: Faride Mereb, Jorge Blanco, Karmele Leizaola, Juan Carlos Darias, Alejandro Freitez.
+- [Estonia](https://famousdesigners.biblioverse.org/countries/estonia.html): 18 names. Top: Aili Vint, Gert Sellheim, Tõnu Kaalep, Ivar Sakk, Marko Kekišev.
+- [Croatia](https://famousdesigners.biblioverse.org/countries/croatia.html): 15 names. Top: Igor Kordej, Nora Turato, Boris Ljubičić, Nikola Đurek, Felix Soletic.
+- [Latvia](https://famousdesigners.biblioverse.org/countries/latvia.html): 14 names. Top: Valdis Celms, Gunārs Lūsis, Laimonis Šēnbergs, Maija Dragūne, Nicolas Sidjakov.
+- [Montenegro](https://famousdesigners.biblioverse.org/countries/montenegro.html): 13 names. Top: Alena Polesu, Alexey Kuvaldin, Anna Tsvetkova, Daria Gadalova, Dima Isakov.
+- [Lebanon](https://famousdesigners.biblioverse.org/countries/lebanon.html): 12 names. Top: Mouna Bassili Sehnaoui, Nadine Chahine, Huda Smitshuijzen AbiFarès, Kristyan Sarkis, Pascal Zoghbi.
+- [Slovakia](https://famousdesigners.biblioverse.org/countries/slovakia.html): 12 names. Top: Peter Biľak, Katarina Benzova, Andrej Pauliny, Tomáš Brousil, Andrej Krátky.
+- [Ecuador](https://famousdesigners.biblioverse.org/countries/ecuador.html): 11 names. Top: José Domingo Laso, Alejandro Calderón (zurdo), Jesús Arevalo, Jonathan Ortiz, Luiggi Serrano.
+- [Uzbekistan](https://famousdesigners.biblioverse.org/countries/uzbekistan.html): 11 names. Top: Abduqodir Kozimjonov, Alen Zagardinov, Artyom Khamitov, Azizbek Sayidov, Iskndream (Iskander Yusupdjanov).
+- [Iceland](https://famousdesigners.biblioverse.org/countries/iceland.html): 10 names. Top: Anna Bjorn, Hlynur Atlason, Anastasia Pogorelova, Anton Darri Pálmarsson, Einar Gudmundsson.
+- [Costa Rica](https://famousdesigners.biblioverse.org/countries/costa-rica.html): 9 names. Top: Ale Goyenaga, Alfredo Enciso, Bruno Campos, Dan Mora, Marcelo Jiménez.
+- [Jordan](https://famousdesigners.biblioverse.org/countries/jordan.html): 9 names. Top: بيت التخصص, Ali Almasri, Ehab Ahmad, Hey Porter, Hussein Alazaat.
+- [Palestine](https://famousdesigners.biblioverse.org/countries/palestine.html): 9 names. Top: Kamal Boullata, Alaa Adel, Baraa Zoroub, Mohammed Aiman, Nagham Alyan.
+- [Uruguay](https://famousdesigners.biblioverse.org/countries/uruguay.html): 8 names. Top: Eloísa Ibarra, Manuel Espínola Gómez, Rodrigo Moraes, Avril Ponce de León, Fermín Guerrero.
+- [Nigeria](https://famousdesigners.biblioverse.org/countries/nigeria.html): 7 names. Top: Iyebiye Adeitan, Ajala Victor, Ayomide Ajibade, Chisaokwu Joboson, David James Udoh.
+- [Bosnia and Herzegovina](https://famousdesigners.biblioverse.org/countries/bosnia-and-herzegovina.html): 6 names. Top: Mirko Ilić, Рагиб Лубовац, Bojan Hadžihalilović, Dalida Karić-Hadžiahmetović, Damjan Ćorić.
+- [Kyrgyzstan](https://famousdesigners.biblioverse.org/countries/kyrgyzstan.html): 6 names. Top: Kan Salt, Lera Hegai, Marcel Sheishenov, Nargiza Kulataeva, Nurbek Nas.
+- [Luxembourg](https://famousdesigners.biblioverse.org/countries/luxembourg.html): 6 names. Top: Lambert Herr, Lex Weyer, Paul Kirps, Pit Weyer, Kaiwa.
+- [Moldova](https://famousdesigners.biblioverse.org/countries/moldova.html): 6 names. Top: Alex Rudenco, Anatolie Micaliuc, Arina Shmyh, Artiom Vladimir, Lime Games.
+- [Syria](https://famousdesigners.biblioverse.org/countries/syria.html): 6 names. Top: Mamoun Sakkal, Mouneer Al-Shaarani, Abdulkader Arnaout, Hashem Kammasheh, Mohamad Dakak.
+- [Albania](https://famousdesigners.biblioverse.org/countries/albania.html): 5 names. Top: Adela Demetja, Shyqri Nimani, Anastasiya Savilla, Saki Hajdari, Vasjen Katro.
+- [Morocco](https://famousdesigners.biblioverse.org/countries/morocco.html): 5 names. Top: Khalid B, Rachidy Abdelmajid, Romain Trystram, Safaâ Beni-azza, Zouhair Taghi.
+- [North Macedonia](https://famousdesigners.biblioverse.org/countries/north-macedonia.html): 5 names. Top: Zoran Cardula, Antonio Stojceski, Damjan Cvetkov-Dimitrov, Hristijan Stankovski, Martin Mitrovski.
+- [Qatar](https://famousdesigners.biblioverse.org/countries/qatar.html): 5 names. Top: Aamina Ahsan, Daniil Abramov, Nouail Med, Waqar A. Ahsan, Waqar Ali.
+- [Sudan](https://famousdesigners.biblioverse.org/countries/sudan.html): 5 names. Top: Assil Diab, Sharhabil Ahmed, Alaa Satir, Salah El Mur, Khalid Albaih.
+- [Bolivia](https://famousdesigners.biblioverse.org/countries/bolivia.html): 4 names. Top: Carlos Laruta, Jorge R. Canedo Estrada (Jr.canest), Mathew Prada, Rubén Salinas.
+- [Zimbabwe](https://famousdesigners.biblioverse.org/countries/zimbabwe.html): 4 names. Top: Nontsikelelo Mutiti, Osmond Tshuma, Saki Mafundikwa, Tapiwanashe Sebastian Garikayi.
+- [Kuwait](https://famousdesigners.biblioverse.org/countries/kuwait.html): 3 names. Top: Ali Aljilani, Mefleh Aldosari, Rami Hoballah.
+- [Myanmar](https://famousdesigners.biblioverse.org/countries/myanmar.html): 3 names. Top: Kevin Htoon, Poe Lay Nyein, Ryan Pyae.
+- [Panama](https://famousdesigners.biblioverse.org/countries/panama.html): 3 names. Top: Antonio Jose Guzman, Amelie Areco, Jorge Arango.
+- [Sri Lanka](https://famousdesigners.biblioverse.org/countries/sri-lanka.html): 3 names. Top: Suranga Udari, Pathum Egodawatta, Tharique Azeez.
+- [Cambodia](https://famousdesigners.biblioverse.org/countries/cambodia.html): 2 names. Top: Ong Keamesa, Theang (ធង កសល).
+- [Dominican Republic](https://famousdesigners.biblioverse.org/countries/dominican-republic.html): 2 names. Top: Cuadra Post, Iván Núñez.
+- [El Salvador](https://famousdesigners.biblioverse.org/countries/el-salvador.html): 2 names. Top: Fidel Peña, Lucía Shi.
+- [Fiji](https://famousdesigners.biblioverse.org/countries/fiji.html): 2 names. Top: Shabnam Shiwan, Y8 BGM.
+- [Guatemala](https://famousdesigners.biblioverse.org/countries/guatemala.html): 2 names. Top: Tokebi, Juan José Gálvez.
+- [Iraq](https://famousdesigners.biblioverse.org/countries/iraq.html): 2 names. Top: Nadhim Ramzi, Nedim Kufi.
+- [Kenya](https://famousdesigners.biblioverse.org/countries/kenya.html): 2 names. Top: Martin Katibi, Valentino Vergan.
+- [Nicaragua](https://famousdesigners.biblioverse.org/countries/nicaragua.html): 2 names. Top: Dainin Solis, Gabriela Blandón.
+- [Paraguay](https://famousdesigners.biblioverse.org/countries/paraguay.html): 2 names. Top: Derlis Villagra, Fafo Ferrão.
+- [Trinidad and Tobago](https://famousdesigners.biblioverse.org/countries/trinidad-and-tobago.html): 2 names. Top: Everard McBain, Sekani Solomon.
+- [Yemen](https://famousdesigners.biblioverse.org/countries/yemen.html): 2 names. Top: عبدالكريم الإدريسي, Amr BinSalm.
+- [Afghanistan](https://famousdesigners.biblioverse.org/countries/afghanistan.html): 1 names. Top: Manija Emran.
+- [Andorra](https://famousdesigners.biblioverse.org/countries/andorra.html): 1 names. Top: Andrei Kobushenko.
+- [Democratic Republic of the Congo](https://famousdesigners.biblioverse.org/countries/democratic-republic-of-the-congo.html): 1 names. Top: Baraka Lurhakwa.
+- [Ethiopia](https://famousdesigners.biblioverse.org/countries/ethiopia.html): 1 names. Top: Yohannes Mulugeta.
+- [Ghana](https://famousdesigners.biblioverse.org/countries/ghana.html): 1 names. Top: Ebenezer Agyeman.
+- [Jamaica](https://famousdesigners.biblioverse.org/countries/jamaica.html): 1 names. Top: Ian Moo-Young.
+- [Liechtenstein](https://famousdesigners.biblioverse.org/countries/liechtenstein.html): 1 names. Top: Josef Seger.
+- [Mauritius](https://famousdesigners.biblioverse.org/countries/mauritius.html): 1 names. Top: Gabrielle Wiehe.
+- [Mongolia](https://famousdesigners.biblioverse.org/countries/mongolia.html): 1 names. Top: Batzorig Regzen.
+- [Oman](https://famousdesigners.biblioverse.org/countries/oman.html): 1 names. Top: Ibrahim Shaqura.
+- [Republic of the Congo](https://famousdesigners.biblioverse.org/countries/republic-of-the-congo.html): 1 names. Top: Erik Adigard.
+- [Saint Vincent and the Grenadines](https://famousdesigners.biblioverse.org/countries/saint-vincent-and-the-grenadines.html): 1 names. Top: Stanislav Zerographics.
+- [Senegal](https://famousdesigners.biblioverse.org/countries/senegal.html): 1 names. Top: Ousmane Mbaye.
+- [Somalia](https://famousdesigners.biblioverse.org/countries/somalia.html): 1 names. Top: Alexey Loparev.
+- [Suriname](https://famousdesigners.biblioverse.org/countries/suriname.html): 1 names. Top: Piem Reiziger.
+- [Turkmenistan](https://famousdesigners.biblioverse.org/countries/turkmenistan.html): 1 names. Top: Alexandra Erkaeva.
+- [Uganda](https://famousdesigners.biblioverse.org/countries/uganda.html): 1 names. Top: Anne K. Rweyora.

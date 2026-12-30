@@ -1,0 +1,137 @@
+# Designers Famosos
+
+> Rankings de designers por categoria e país. A ordem segue o número de idiomas com artigo na Wikipédia: mede fama, não qualidade. 17966 nomes. Um projeto da BiblioVerse.
+
+- [Ranking geral](https://famousdesigners.biblioverse.org/br/designers.html): 3753 nomes. Primeiros: Jony Ive, El Lissitzky, Alexander Rodchenko, Saul Bass, Giorgetto Giugiaro.
+- [Mulheres no design](https://famousdesigners.biblioverse.org/br/listas/mulheres.html): 375 nomes. Primeiros: Susan Kare, Eiko Ishioka, Margaret Calvert, Paula Scher, Carol Twombly.
+- [Design gráfico](https://famousdesigners.biblioverse.org/br/categorias/design-grafico.html): 5390 nomes. Primeiros: Jony Ive, El Lissitzky, Alexander Rodchenko, Saul Bass, Storm Thorgerson.
+- [Logo e IV](https://famousdesigners.biblioverse.org/br/categorias/logo-e-iv.html): 1671 nomes. Primeiros: Alexander Rodchenko, Saul Bass, Raymond Loewy, Adrian Frutiger, Paul Rand.
+- [Designers de tipografia](https://famousdesigners.biblioverse.org/br/categorias/tipografia.html): 1995 nomes. Primeiros: El Lissitzky, Adrian Frutiger, Susan Kare, Claude Garamond, Milton Glaser.
+- [Designers de revistas e livros](https://famousdesigners.biblioverse.org/br/categorias/revistas-e-livros.html): 1381 nomes. Primeiros: El Lissitzky, Alexander Rodchenko, Saul Bass, John Heartfield, Paul Rand.
+- [Infografistas](https://famousdesigners.biblioverse.org/br/categorias/infografistas.html): 678 nomes. Primeiros: Otl Aicher, Erik Spiekermann, Margaret Calvert, Massimo Vignelli, Harry Beck.
+- [UX/UI designers](https://famousdesigners.biblioverse.org/br/categorias/ux-ui.html): 1392 nomes. Primeiros: Jony Ive, Jef Raskin, Susan Kare, Bill Moggridge, Alan Cooper.
+- [Motion design](https://famousdesigners.biblioverse.org/br/categorias/motion-design.html): 898 nomes. Primeiros: Saul Bass, Maurice Binder, Martin Lambie-Nairn, Hans Donner, Wayne Fitzgerald.
+- [Design industrial e de produto](https://famousdesigners.biblioverse.org/br/categorias/design-industrial-e-de-produto.html): 1769 nomes. Primeiros: Jony Ive, Alexander Rodchenko, Giorgetto Giugiaro, Raymond Loewy, Philippe Starck.
+- [Estados Unidos](https://famousdesigners.biblioverse.org/br/paises/estados-unidos.html): 1362 nomes. Primeiros: Saul Bass, Jef Raskin, Paul Rand, Susan Kare, Milton Glaser.
+- [Brasil](https://famousdesigners.biblioverse.org/br/paises/brasil.html): 1124 nomes. Primeiros: Fernanda Viégas, Bea Feitler, Hans Donner, Everaldo Coelho, Sergio Rodrigues.
+- [Alemanha](https://famousdesigners.biblioverse.org/br/paises/alemanha.html): 784 nomes. Primeiros: Dieter Rams, John Heartfield, Jan Tschichold, Otl Aicher, Hermann Zapf.
+- [Rússia](https://famousdesigners.biblioverse.org/br/paises/russia.html): 697 nomes. Primeiros: El Lissitzky, Alexander Rodchenko, Gustavs Klucis, Heorhii Narbut, Maral Rahmanzade.
+- [Reino Unido](https://famousdesigners.biblioverse.org/br/paises/reino-unido.html): 587 nomes. Primeiros: Jony Ive, Storm Thorgerson, David Armstrong-Jones, 2nd Earl of Snowdon, John Baskerville, Eric Gill.
+- [Polônia](https://famousdesigners.biblioverse.org/br/paises/polonia.html): 372 nomes. Primeiros: Henryk Tomaszewski, Jan Lenica, Ewa Braun, Rafał Olbiński, Wojciech Fangor.
+- [Japão](https://famousdesigners.biblioverse.org/br/paises/japao.html): 368 nomes. Primeiros: Eiko Ishioka, Shigeo Fukuda, Shigetaka Kurita, Kenya Hara, Atsuko Nishida.
+- [Itália](https://famousdesigners.biblioverse.org/br/paises/italia.html): 367 nomes. Primeiros: Giorgetto Giugiaro, Ettore Sottsass, Giambattista Bodoni, Bruno Munari, Flaminio Bertoni.
+- [Espanha](https://famousdesigners.biblioverse.org/br/paises/espanha.html): 354 nomes. Primeiros: Javier Mariscal, Ulpiano Checa, Alexandre de Riquer, Josep Renau, Carles Fontserè.
+- [Países Baixos](https://famousdesigners.biblioverse.org/br/paises/paises-baixos.html): 344 nomes. Primeiros: Dick Bruna, Willem Sandberg, Adrian van Hooydonk, Hella Jongerius, Joost Swarte.
+- [França](https://famousdesigners.biblioverse.org/br/paises/franca.html): 306 nomes. Primeiros: Raymond Loewy, Philippe Starck, Jules Chéret, Claude Garamond, Eugène Grasset.
+- [Coreia do Sul](https://famousdesigners.biblioverse.org/br/paises/coreia-do-sul.html): 295 nomes. Primeiros: Min Hee-jin, Ahn Sang-soo, Yang Sung-chun, Kuho Jung, 권 지우.
+- [Canadá](https://famousdesigners.biblioverse.org/br/paises/canada.html): 271 nomes. Primeiros: Karim Rashid, Hugh Syme, Alma Duncan, Gustavo Chams, Indrani Pal-Chaudhuri.
+- [Ucrânia](https://famousdesigners.biblioverse.org/br/paises/ucrania.html): 252 nomes. Primeiros: Andriy Yermolenko, Mehemed Fehmy Agha, Diana Berg, Liuboslav Hutsaliuk, Zavoloka.
+- [Hungria](https://famousdesigners.biblioverse.org/br/paises/hungria.html): 199 nomes. Primeiros: Sándor Bortnyik, György Kepes, Jules Engel, Tibor Kalman, Erwin Raisz.
+- [Austrália](https://famousdesigners.biblioverse.org/br/paises/australia.html): 187 nomes. Primeiros: Marc Newson, Harold Thomas, Nikita Ridgeway, Dan O'Connor, Alex Stitt.
+- [China](https://famousdesigners.biblioverse.org/br/paises/china.html): 181 nomes. Primeiros: Kan Tai-keung, Wong Ping Pui, 王敏 (平面设计师), Albert Kai-Wing Ng, Kōichi Ōmura.
+- [Argentina](https://famousdesigners.biblioverse.org/br/paises/argentina.html): 180 nomes. Primeiros: Ignacio Huang, Leo Obstbaum, América Sánchez, Alejandro Ros, Rodrigo Otazu.
+- [Suíça](https://famousdesigners.biblioverse.org/br/paises/suica.html): 168 nomes. Primeiros: Adrian Frutiger, Max Miedinger, Josef Müller-Brockmann, Rea Stark, Armin Hofmann.
+- [Vietnã](https://famousdesigners.biblioverse.org/br/paises/vietna.html): 157 nomes. Primeiros: Khoi Vinh, Alex Dang, Đan Thanh Linh, Andree Nguyen, Anray Lộc.
+- [Índia](https://famousdesigners.biblioverse.org/br/paises/india.html): 135 nomes. Primeiros: R K Joshi, Sharmishta Roy, Prinz Nithik, Ranen Ayan Dutt, Sujata Keshavan.
+- [Indonésia](https://famousdesigners.biblioverse.org/br/paises/indonesia.html): 131 nomes. Primeiros: Dwinita Larasati, Adien Gunarta, Abdul Djalil Pirous, Sabrina Rochelle Kalangie, Jessica Kumala Wongso.
+- [Portugal](https://famousdesigners.biblioverse.org/br/paises/portugal.html): 118 nomes. Primeiros: Manuel Lima, José Pinto Coelho, Alda Rosa, Nuno Pinheiro, Bráulio Amado.
+- [Suécia](https://famousdesigners.biblioverse.org/br/paises/suecia.html): 114 nomes. Primeiros: Sixten Sason, Carl Malmsten, Anna Maria Thelott, Franko Luin, Gillis Lundgren.
+- [Bangladesh](https://famousdesigners.biblioverse.org/br/paises/bangladesh.html): 113 nomes. Primeiros: Abdul Gaffar, Abdullah Al Mamun, Abir Hossen, Abu Hanif Sajal, Abu Rahan.
+- [México](https://famousdesigners.biblioverse.org/br/paises/mexico.html): 111 nomes. Primeiros: Mónica Mayer, Arturo Vega, Vicente Rojo Almazán, Nunik Sauret, Angélica Carrasco.
+- [Turquia](https://famousdesigners.biblioverse.org/br/paises/turquia.html): 107 nomes. Primeiros: Mengü Ertel, İhap Hulusi Görey, John Vassos, Rodin Alper Bingöl, Erdoğan Karayel.
+- [Dinamarca](https://famousdesigners.biblioverse.org/br/paises/dinamarca.html): 101 nomes. Primeiros: Verner Panton, Hans Wegner, Poul Kjærholm, Nanna Ditzel, Astrid Andreasen.
+- [Áustria](https://famousdesigners.biblioverse.org/br/paises/austria.html): 99 nomes. Primeiros: Herbert Bayer, Robert Kalina, Alfred Roller, Ditha Moser, Vasyl Kasiyan.
+- [Finlândia](https://famousdesigners.biblioverse.org/br/paises/finlandia.html): 90 nomes. Primeiros: Eero Aarnio, Ilmari Tapiovaara, Pirkko Vahtero, Henry Ericsson, Erik Bruun.
+- [Taiwan](https://famousdesigners.biblioverse.org/br/paises/taiwan.html): 90 nomes. Primeiros: 王志弘, Lo, Yu-Fen, 余 松翰, 慢熟工作室 楊少鈞, 楊 順志.
+- [Bélgica](https://famousdesigners.biblioverse.org/br/paises/belgica.html): 89 nomes. Primeiros: Gisbert Combaz, Antoine de Vinck, Maarten van Severen, Man Arenas, Elisabeth Wesmael.
+- [República Tcheca](https://famousdesigners.biblioverse.org/br/paises/republica-tcheca.html): 86 nomes. Primeiros: Václav Špála, František Štorm, Daniela Komatović, Helena Bochořáková-Dittrichová, Josef Týfa.
+- [Egito](https://famousdesigners.biblioverse.org/br/paises/egito.html): 81 nomes. Primeiros: Deena Mohamed, Ganzeer, كاريل حمصي, Abdelrahim Amer, Abdelrahman Adel.
+- [Noruega](https://famousdesigners.biblioverse.org/br/paises/noruega.html): 80 nomes. Primeiros: Peter Opsvik, Stian Hole, Tias Eckhoff, Johan Nordhagen, Øyvind Torseter.
+- [Romênia](https://famousdesigners.biblioverse.org/br/paises/romenia.html): 74 nomes. Primeiros: Julius Podlipny, Bogdan Lascăr, Gyöngyvér Horváth, Marin Iorda, Daniel Dociu.
+- [Geórgia](https://famousdesigners.biblioverse.org/br/paises/georgia.html): 72 nomes. Primeiros: Zviad Tsikolia, Nodar Malazonia, Татьяна Гуляева, Alan Gе, Alex Gorbunov.
+- [Chile](https://famousdesigners.biblioverse.org/br/paises/chile.html): 69 nomes. Primeiros: Matias Duarte, Alejandra Mustakis, Guisela Coto Mendoza Puentes, Hernando León, Santiago Nattino.
+- [Irã](https://famousdesigners.biblioverse.org/br/paises/ira.html): 69 nomes. Primeiros: Vishka Asayesh, Reza Abedini, Ghobad Shiva, Arapik Baghdasarian, Mohammad Ehsai.
+- [Lituânia](https://famousdesigners.biblioverse.org/br/paises/lituania.html): 69 nomes. Primeiros: Gražina Didelytė, Moses Bahelfer, Rimantas Baldišius, Algis Kliševičius, Antanas Jankevičius.
+- [Colômbia](https://famousdesigners.biblioverse.org/br/paises/colombia.html): 63 nomes. Primeiros: Héctor Luis Bustamante, Angela Guzman, Sergio Trujillo Magnenat, Antonio Grass, Bernardo Rincón.
+- [Israel](https://famousdesigners.biblioverse.org/br/paises/israel.html): 59 nomes. Primeiros: Ron Arad, Franzisca Baruch, Henri Friedlaender, Franz Kraus, Isaak Hayik.
+- [Sérvia](https://famousdesigners.biblioverse.org/br/paises/servia.html): 59 nomes. Primeiros: Predrag Jakovljević, Radojica Živanović, Ferenc Baráth, Jovica Veljović, Rastko Ćirić.
+- [Emirados Árabes Unidos](https://famousdesigners.biblioverse.org/br/paises/emirados-arabes-unidos.html): 58 nomes. Primeiros: A. Hasan, Abd Shahad, Abdo Mohamed, Adi Ulitski, Agitparohod Skryabin.
+- [Arábia Saudita](https://famousdesigners.biblioverse.org/br/paises/arabia-saudita.html): 57 nomes. Primeiros: Loai Naseem, Basmah Felemban, Abdelrahman Khaled, Abdulrahman Alfuhed, Adeeb Ramadan.
+- [Bielorrússia](https://famousdesigners.biblioverse.org/br/paises/bielorrussia.html): 50 nomes. Primeiros: Валерый Антонавіч Рагалевіч, Уладзімір Іосіфавіч Жук, Aleh Hlekau, Maria Ihnatowicz, Вика Гучок.
+- [Bulgária](https://famousdesigners.biblioverse.org/br/paises/bulgaria.html): 50 nomes. Primeiros: Stefan Kanchev, Boris Angeluschew, Stefan Valev, Georgi Yanakiev, Vassil Yontchev.
+- [Paquistão](https://famousdesigners.biblioverse.org/br/paises/paquistao.html): 37 nomes. Primeiros: Tony Arefin, Shehzil Malik, Adnan Didar, Aimen Arif, Aliyan karim.
+- [Cazaquistão](https://famousdesigners.biblioverse.org/br/paises/cazaquistao.html): 35 nomes. Primeiros: Татьяна Терентьева, Ädilbek Kaisa, Aidar Musin, Alexander Pototsky, Alexandr Bairamov.
+- [Nova Zelândia](https://famousdesigners.biblioverse.org/br/paises/nova-zelandia.html): 35 nomes. Primeiros: Eileen Mayo, Joseph Churchward, Joseph Claude Sinel, Sarah Laing, Clifton Firth.
+- [Hong Kong](https://famousdesigners.biblioverse.org/br/paises/hong-kong.html): 34 nomes. Primeiros: Or Chi-kin, Adolfo Arranz, Alice Mourou, Anthony Lam, Aria Yu.
+- [Grécia](https://famousdesigners.biblioverse.org/br/paises/grecia.html): 32 nomes. Primeiros: Athanasios Babalis, Charis Tsevis, Adamantia Chatzivasileiou, Alex Pyrenis, Alexandros Nikou.
+- [Filipinas](https://famousdesigners.biblioverse.org/br/paises/filipinas.html): 27 nomes. Primeiros: Kenneth Cobonpue, Adonis Durado, Carlo Vergara, CJ de Silva, Reese Lansangan.
+- [Malásia](https://famousdesigners.biblioverse.org/br/paises/malasia.html): 26 nomes. Primeiros: Fahmi Reza, Tapa, BoonHwee Tay, Cheong Zhi Ling, CK Chin.
+- [Tailândia](https://famousdesigners.biblioverse.org/br/paises/tailandia.html): 26 nomes. Primeiros: Anuthin Wongsunkakon, Jennarong Muengtaweepongsa, Arjin Tai, Bavorn Joradol, Daria Arefyeva.
+- [Cuba](https://famousdesigners.biblioverse.org/br/paises/cuba.html): 24 nomes. Primeiros: José Fúster, Luis Vega de Castro, José Manuel Villa Castillo, Nelson Ponce, Vicente Wolf.
+- [Singapura](https://famousdesigners.biblioverse.org/br/paises/singapura.html): 24 nomes. Primeiros: Amy Cheng, Alla Lopatkova, Andy Reynolds, Bao Lam, Chao Quan Choo.
+- [Armênia](https://famousdesigners.biblioverse.org/br/paises/armenia.html): 22 nomes. Primeiros: Gayane Gyulamiryan, Khachik Samvelyan, Aleksandr Shingarev, Anna Matevosian, Anton Skvortsov.
+- [Peru](https://famousdesigners.biblioverse.org/br/paises/peru.html): 22 nomes. Primeiros: Monky, Verónica Rueckner, Anderson Carranza Chilcano, Andrés Nakamatsu, Cástor Vera.
+- [África do Sul](https://famousdesigners.biblioverse.org/br/paises/africa-do-sul.html): 22 nomes. Primeiros: ByLwansta, Theo Crosby, Brian Carter, Carien Moolman, Casper Schutte.
+- [Irlanda](https://famousdesigners.biblioverse.org/br/paises/irlanda.html): 21 nomes. Primeiros: Steve Averill, Jarlath Hayes, Elizabeth Shaw, Alan Aboud, Alan Early.
+- [Azerbaijão](https://famousdesigners.biblioverse.org/br/paises/azerbaijao.html): 20 nomes. Primeiros: Rasul Hasan, Chinara Shukurova, Farzaly Projects, Fidan Memmedli, Gunay Hasanova.
+- [Chipre](https://famousdesigners.biblioverse.org/br/paises/chipre.html): 20 nomes. Primeiros: Alex Star, Alexander Aubakirov, Alina Mozer, Anastasia Chaosego, Anastasiia Rub.
+- [Eslovênia](https://famousdesigners.biblioverse.org/br/paises/eslovenia.html): 20 nomes. Primeiros: Miljenko Licul, Oskar Kogoj, Karel Zelenko, Nika Zupanc, Robert Lešnik.
+- [Venezuela](https://famousdesigners.biblioverse.org/br/paises/venezuela.html): 19 nomes. Primeiros: Faride Mereb, Jorge Blanco, Karmele Leizaola, Juan Carlos Darias, Alejandro Freitez.
+- [Estônia](https://famousdesigners.biblioverse.org/br/paises/estonia.html): 18 nomes. Primeiros: Aili Vint, Gert Sellheim, Tõnu Kaalep, Ivar Sakk, Marko Kekišev.
+- [Croácia](https://famousdesigners.biblioverse.org/br/paises/croacia.html): 15 nomes. Primeiros: Igor Kordej, Nora Turato, Boris Ljubičić, Nikola Đurek, Felix Soletic.
+- [Letônia](https://famousdesigners.biblioverse.org/br/paises/letonia.html): 14 nomes. Primeiros: Valdis Celms, Gunārs Lūsis, Laimonis Šēnbergs, Maija Dragūne, Nicolas Sidjakov.
+- [Montenegro](https://famousdesigners.biblioverse.org/br/paises/montenegro.html): 13 nomes. Primeiros: Alena Polesu, Alexey Kuvaldin, Anna Tsvetkova, Daria Gadalova, Dima Isakov.
+- [Líbano](https://famousdesigners.biblioverse.org/br/paises/libano.html): 12 nomes. Primeiros: Mouna Bassili Sehnaoui, Nadine Chahine, Huda Smitshuijzen AbiFarès, Kristyan Sarkis, Pascal Zoghbi.
+- [Eslováquia](https://famousdesigners.biblioverse.org/br/paises/eslovaquia.html): 12 nomes. Primeiros: Peter Biľak, Katarina Benzova, Andrej Pauliny, Tomáš Brousil, Andrej Krátky.
+- [Equador](https://famousdesigners.biblioverse.org/br/paises/equador.html): 11 nomes. Primeiros: José Domingo Laso, Alejandro Calderón (zurdo), Jesús Arevalo, Jonathan Ortiz, Luiggi Serrano.
+- [Uzbequistão](https://famousdesigners.biblioverse.org/br/paises/uzbequistao.html): 11 nomes. Primeiros: Abduqodir Kozimjonov, Alen Zagardinov, Artyom Khamitov, Azizbek Sayidov, Iskndream (Iskander Yusupdjanov).
+- [Islândia](https://famousdesigners.biblioverse.org/br/paises/islandia.html): 10 nomes. Primeiros: Anna Bjorn, Hlynur Atlason, Anastasia Pogorelova, Anton Darri Pálmarsson, Einar Gudmundsson.
+- [Costa Rica](https://famousdesigners.biblioverse.org/br/paises/costa-rica.html): 9 nomes. Primeiros: Ale Goyenaga, Alfredo Enciso, Bruno Campos, Dan Mora, Marcelo Jiménez.
+- [Jordânia](https://famousdesigners.biblioverse.org/br/paises/jordania.html): 9 nomes. Primeiros: بيت التخصص, Ali Almasri, Ehab Ahmad, Hey Porter, Hussein Alazaat.
+- [Estado da Palestina](https://famousdesigners.biblioverse.org/br/paises/estado-da-palestina.html): 9 nomes. Primeiros: Kamal Boullata, Alaa Adel, Baraa Zoroub, Mohammed Aiman, Nagham Alyan.
+- [Uruguai](https://famousdesigners.biblioverse.org/br/paises/uruguai.html): 8 nomes. Primeiros: Eloísa Ibarra, Manuel Espínola Gómez, Rodrigo Moraes, Avril Ponce de León, Fermín Guerrero.
+- [Nigéria](https://famousdesigners.biblioverse.org/br/paises/nigeria.html): 7 nomes. Primeiros: Iyebiye Adeitan, Ajala Victor, Ayomide Ajibade, Chisaokwu Joboson, David James Udoh.
+- [Bósnia e Herzegovina](https://famousdesigners.biblioverse.org/br/paises/bosnia-e-herzegovina.html): 6 nomes. Primeiros: Mirko Ilić, Рагиб Лубовац, Bojan Hadžihalilović, Dalida Karić-Hadžiahmetović, Damjan Ćorić.
+- [Quirguistão](https://famousdesigners.biblioverse.org/br/paises/quirguistao.html): 6 nomes. Primeiros: Kan Salt, Lera Hegai, Marcel Sheishenov, Nargiza Kulataeva, Nurbek Nas.
+- [Luxemburgo](https://famousdesigners.biblioverse.org/br/paises/luxemburgo.html): 6 nomes. Primeiros: Lambert Herr, Lex Weyer, Paul Kirps, Pit Weyer, Kaiwa.
+- [Moldávia](https://famousdesigners.biblioverse.org/br/paises/moldavia.html): 6 nomes. Primeiros: Alex Rudenco, Anatolie Micaliuc, Arina Shmyh, Artiom Vladimir, Lime Games.
+- [Síria](https://famousdesigners.biblioverse.org/br/paises/siria.html): 6 nomes. Primeiros: Mamoun Sakkal, Mouneer Al-Shaarani, Abdulkader Arnaout, Hashem Kammasheh, Mohamad Dakak.
+- [Albânia](https://famousdesigners.biblioverse.org/br/paises/albania.html): 5 nomes. Primeiros: Adela Demetja, Shyqri Nimani, Anastasiya Savilla, Saki Hajdari, Vasjen Katro.
+- [Marrocos](https://famousdesigners.biblioverse.org/br/paises/marrocos.html): 5 nomes. Primeiros: Khalid B, Rachidy Abdelmajid, Romain Trystram, Safaâ Beni-azza, Zouhair Taghi.
+- [Macedônia do Norte](https://famousdesigners.biblioverse.org/br/paises/macedonia-do-norte.html): 5 nomes. Primeiros: Zoran Cardula, Antonio Stojceski, Damjan Cvetkov-Dimitrov, Hristijan Stankovski, Martin Mitrovski.
+- [Catar](https://famousdesigners.biblioverse.org/br/paises/catar.html): 5 nomes. Primeiros: Aamina Ahsan, Daniil Abramov, Nouail Med, Waqar A. Ahsan, Waqar Ali.
+- [Sudão](https://famousdesigners.biblioverse.org/br/paises/sudao.html): 5 nomes. Primeiros: Assil Diab, Sharhabil Ahmed, Alaa Satir, Salah El Mur, Khalid Albaih.
+- [Bolívia](https://famousdesigners.biblioverse.org/br/paises/bolivia.html): 4 nomes. Primeiros: Carlos Laruta, Jorge R. Canedo Estrada (Jr.canest), Mathew Prada, Rubén Salinas.
+- [Zimbábue](https://famousdesigners.biblioverse.org/br/paises/zimbabue.html): 4 nomes. Primeiros: Nontsikelelo Mutiti, Osmond Tshuma, Saki Mafundikwa, Tapiwanashe Sebastian Garikayi.
+- [Kuwait](https://famousdesigners.biblioverse.org/br/paises/kuwait.html): 3 nomes. Primeiros: Ali Aljilani, Mefleh Aldosari, Rami Hoballah.
+- [Birmânia](https://famousdesigners.biblioverse.org/br/paises/birmania.html): 3 nomes. Primeiros: Kevin Htoon, Poe Lay Nyein, Ryan Pyae.
+- [Panamá](https://famousdesigners.biblioverse.org/br/paises/panama.html): 3 nomes. Primeiros: Antonio Jose Guzman, Amelie Areco, Jorge Arango.
+- [Sri Lanka](https://famousdesigners.biblioverse.org/br/paises/sri-lanka.html): 3 nomes. Primeiros: Suranga Udari, Pathum Egodawatta, Tharique Azeez.
+- [Camboja](https://famousdesigners.biblioverse.org/br/paises/camboja.html): 2 nomes. Primeiros: Ong Keamesa, Theang (ធង កសល).
+- [República Dominicana](https://famousdesigners.biblioverse.org/br/paises/republica-dominicana.html): 2 nomes. Primeiros: Cuadra Post, Iván Núñez.
+- [El Salvador](https://famousdesigners.biblioverse.org/br/paises/el-salvador.html): 2 nomes. Primeiros: Fidel Peña, Lucía Shi.
+- [Fiji](https://famousdesigners.biblioverse.org/br/paises/fiji.html): 2 nomes. Primeiros: Shabnam Shiwan, Y8 BGM.
+- [Guatemala](https://famousdesigners.biblioverse.org/br/paises/guatemala.html): 2 nomes. Primeiros: Tokebi, Juan José Gálvez.
+- [Iraque](https://famousdesigners.biblioverse.org/br/paises/iraque.html): 2 nomes. Primeiros: Nadhim Ramzi, Nedim Kufi.
+- [Quênia](https://famousdesigners.biblioverse.org/br/paises/quenia.html): 2 nomes. Primeiros: Martin Katibi, Valentino Vergan.
+- [Nicarágua](https://famousdesigners.biblioverse.org/br/paises/nicaragua.html): 2 nomes. Primeiros: Dainin Solis, Gabriela Blandón.
+- [Paraguai](https://famousdesigners.biblioverse.org/br/paises/paraguai.html): 2 nomes. Primeiros: Derlis Villagra, Fafo Ferrão.
+- [Trindade e Tobago](https://famousdesigners.biblioverse.org/br/paises/trindade-e-tobago.html): 2 nomes. Primeiros: Everard McBain, Sekani Solomon.
+- [Iêmen](https://famousdesigners.biblioverse.org/br/paises/iemen.html): 2 nomes. Primeiros: عبدالكريم الإدريسي, Amr BinSalm.
+- [Afeganistão](https://famousdesigners.biblioverse.org/br/paises/afeganistao.html): 1 nomes. Primeiros: Manija Emran.
+- [Andorra](https://famousdesigners.biblioverse.org/br/paises/andorra.html): 1 nomes. Primeiros: Andrei Kobushenko.
+- [República Democrática do Congo](https://famousdesigners.biblioverse.org/br/paises/republica-democratica-do-congo.html): 1 nomes. Primeiros: Baraka Lurhakwa.
+- [Etiópia](https://famousdesigners.biblioverse.org/br/paises/etiopia.html): 1 nomes. Primeiros: Yohannes Mulugeta.
+- [Gana](https://famousdesigners.biblioverse.org/br/paises/gana.html): 1 nomes. Primeiros: Ebenezer Agyeman.
+- [Jamaica](https://famousdesigners.biblioverse.org/br/paises/jamaica.html): 1 nomes. Primeiros: Ian Moo-Young.
+- [Liechtenstein](https://famousdesigners.biblioverse.org/br/paises/liechtenstein.html): 1 nomes. Primeiros: Josef Seger.
+- [Maurício](https://famousdesigners.biblioverse.org/br/paises/mauricio.html): 1 nomes. Primeiros: Gabrielle Wiehe.
+- [Mongólia](https://famousdesigners.biblioverse.org/br/paises/mongolia.html): 1 nomes. Primeiros: Batzorig Regzen.
+- [Omã](https://famousdesigners.biblioverse.org/br/paises/oma.html): 1 nomes. Primeiros: Ibrahim Shaqura.
+- [República do Congo](https://famousdesigners.biblioverse.org/br/paises/republica-do-congo.html): 1 nomes. Primeiros: Erik Adigard.
+- [São Vicente e Granadinas](https://famousdesigners.biblioverse.org/br/paises/sao-vicente-e-granadinas.html): 1 nomes. Primeiros: Stanislav Zerographics.
+- [Senegal](https://famousdesigners.biblioverse.org/br/paises/senegal.html): 1 nomes. Primeiros: Ousmane Mbaye.
+- [Somália](https://famousdesigners.biblioverse.org/br/paises/somalia.html): 1 nomes. Primeiros: Alexey Loparev.
+- [Suriname](https://famousdesigners.biblioverse.org/br/paises/suriname.html): 1 nomes. Primeiros: Piem Reiziger.
+- [Turcomenistão](https://famousdesigners.biblioverse.org/br/paises/turcomenistao.html): 1 nomes. Primeiros: Alexandra Erkaeva.
+- [Uganda](https://famousdesigners.biblioverse.org/br/paises/uganda.html): 1 nomes. Primeiros: Anne K. Rweyora.
