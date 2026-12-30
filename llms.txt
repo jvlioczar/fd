@@ -1,11 +1,11 @@
 # Famous Designers
 
-> Rankings of designers by category and country. The order follows the number of Wikipedia languages with an article: it measures fame, not quality. 17966 names. A BiblioVerse project.
+> Rankings of designers by category and country. The order follows the number of Wikipedia languages with an article: it measures fame, not quality. 17967 names. A BiblioVerse project.
 
 - [Overall](https://famousdesigners.biblioverse.org/designers.html): 3753 names. Top: Jony Ive, El Lissitzky, Alexander Rodchenko, Saul Bass, Giorgetto Giugiaro.
 - [Women in design](https://famousdesigners.biblioverse.org/lists/women.html): 375 names. Top: Susan Kare, Eiko Ishioka, Margaret Calvert, Paula Scher, Carol Twombly.
-- [Graphic design](https://famousdesigners.biblioverse.org/categories/graphic-design.html): 5390 names. Top: Jony Ive, El Lissitzky, Alexander Rodchenko, Saul Bass, Storm Thorgerson.
-- [Logo and identity](https://famousdesigners.biblioverse.org/categories/logo-and-identity.html): 1671 names. Top: Alexander Rodchenko, Saul Bass, Raymond Loewy, Adrian Frutiger, Paul Rand.
+- [Graphic design](https://famousdesigners.biblioverse.org/categories/graphic-design.html): 5391 names. Top: Jony Ive, El Lissitzky, Alexander Rodchenko, Saul Bass, Storm Thorgerson.
+- [Logo and identity](https://famousdesigners.biblioverse.org/categories/logo-and-identity.html): 1673 names. Top: Alexander Rodchenko, Saul Bass, Raymond Loewy, Adrian Frutiger, Paul Rand.
 - [Type designers](https://famousdesigners.biblioverse.org/categories/type-designers.html): 1995 names. Top: El Lissitzky, Adrian Frutiger, Susan Kare, Claude Garamond, Milton Glaser.
 - [Magazine and book designers](https://famousdesigners.biblioverse.org/categories/magazine-and-book-design.html): 1381 names. Top: El Lissitzky, Alexander Rodchenko, Saul Bass, John Heartfield, Paul Rand.
 - [Information designers](https://famousdesigners.biblioverse.org/categories/information-designers.html): 678 names. Top: Otl Aicher, Erik Spiekermann, Margaret Calvert, Massimo Vignelli, Harry Beck.
@@ -13,7 +13,7 @@
 - [Motion design](https://famousdesigners.biblioverse.org/categories/motion-design.html): 898 names. Top: Saul Bass, Maurice Binder, Martin Lambie-Nairn, Hans Donner, Wayne Fitzgerald.
 - [Industrial and product design](https://famousdesigners.biblioverse.org/categories/industrial-and-product-design.html): 1769 names. Top: Jony Ive, Alexander Rodchenko, Giorgetto Giugiaro, Raymond Loewy, Philippe Starck.
 - [United States](https://famousdesigners.biblioverse.org/countries/united-states.html): 1362 names. Top: Saul Bass, Jef Raskin, Paul Rand, Susan Kare, Milton Glaser.
-- [Brazil](https://famousdesigners.biblioverse.org/countries/brazil.html): 1124 names. Top: Fernanda Viégas, Bea Feitler, Hans Donner, Everaldo Coelho, Sergio Rodrigues.
+- [Brazil](https://famousdesigners.biblioverse.org/countries/brazil.html): 1125 names. Top: Fernanda Viégas, Bea Feitler, Hans Donner, Everaldo Coelho, Sergio Rodrigues.
 - [Germany](https://famousdesigners.biblioverse.org/countries/germany.html): 784 names. Top: Dieter Rams, John Heartfield, Jan Tschichold, Otl Aicher, Hermann Zapf.
 - [Russia](https://famousdesigners.biblioverse.org/countries/russia.html): 697 names. Top: El Lissitzky, Alexander Rodchenko, Gustavs Klucis, Heorhii Narbut, Maral Rahmanzade.
 - [United Kingdom](https://famousdesigners.biblioverse.org/countries/united-kingdom.html): 587 names. Top: Jony Ive, Storm Thorgerson, David Armstrong-Jones, 2nd Earl of Snowdon, John Baskerville, Eric Gill.
